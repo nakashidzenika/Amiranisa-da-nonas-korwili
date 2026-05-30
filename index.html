@@ -60,19 +60,17 @@
             </a>
 
             <a href="https://maps.app.goo.gl/UzCo4ATPhdCtBzJUA" target="_blank" class="map-link">
-💝 იხილეთ დარბაზი „ლიდერი“ რუკაზე
-
-</a>
+                💝 იხილეთ დარბაზი „ლიდერი“ რუკაზე
             </a>
         </div>
     </div>
 
     <script>
-        // სკრიპტი რომელიც ლინკიდან იღებს სახელს
+        // decodeURIComponent ეხმარება ბრაუზერს სწორად ამოიკითხოს ქართული ასოები ლინკიდან
         const urlParams = new URLSearchParams(window.location.search);
         const name = urlParams.get('name');
         if (name) {
-            document.getElementById('guestName').innerText = "პატივცემულო " + name;
+            document.getElementById('guestName').innerText = "პატივცემულო " + decodeURIComponent(name);
         }
     </script>
 </body>
